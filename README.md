@@ -99,3 +99,4 @@ Desenvolvido por Prix&Bin Webdesign
 
 - [`guias/blindagem-iframe-script-widgets.md`](guias/blindagem-iframe-script-widgets.md): boas praticas e testes para `iframe`, `script` e widgets embutidos (CSP, SRI, `sandbox`, `postMessage`). Complementa a camada B (seguranca) do padrao; use ao embutir widgets em sites de clientes.
 - [`guias/roteiro-lgpd-prixbin.pdf`](guias/roteiro-lgpd-prixbin.pdf): roteiro de uma pagina com o que definir de LGPD antes de escrever a politica de privacidade (dados, finalidade, base legal, controlador e operador, protecao, politica publica). Apoia a camada F (LGPD) do padrao.
+- [`guias/dominio-hospedagem-entrega.md`](guias/dominio-hospedagem-entrega.md): padrão para domínio no nome do cliente, modalidades de hospedagem e suporte, pacote de entrega e checklist de publicação.
